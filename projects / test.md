@@ -27,5 +27,5 @@
 
 ![作品照片](images/demo.jpg)
 
-<img src="images/demo.png"
+<img src="image/demo.png"
      width="300" alt="作品照片">
