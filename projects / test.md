@@ -25,7 +25,7 @@
 [淡江大學]（https://www.tku.edu.tw/)
 [我的作品] （projects/demo.md)
 
-![作品照片](images/demo.jpg)
+![作品照片](../image/demo.jpg)
 
-<img src="image/demo.png"
+<img src="../image/demo.jpg" width="300" alt="作品照片">
      width="300" alt="作品照片">
